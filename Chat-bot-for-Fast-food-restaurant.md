@@ -1,5 +1,6 @@
 Welcome to the Chat-bot-Fast-food-restaurant
 
+Please find below Images for the application where a chat bot is interacting with a User
 
 
 ![Screenshot 2022-11-18 215359](https://user-images.githubusercontent.com/114771900/202830960-403a5dc8-ffc7-42fb-a883-ff24a0c9069f.png)
