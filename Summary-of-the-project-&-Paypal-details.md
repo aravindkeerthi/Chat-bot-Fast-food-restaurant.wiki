@@ -1,4 +1,4 @@
-In this the user can select 2 types of food items from the menu with varied flavours and sizes.
+In this application the user can select 2 types of food items from the menu with varied flavours and sizes.
 Then the user will be redirected to the paypal payment page with their order details. Once the payment is successfully finished then the user will receive the order confirmation and delivery details.
 
 Please see below image for the paypal payment gateway!!!
